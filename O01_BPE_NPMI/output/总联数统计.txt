@@ -1,0 +1,22 @@
+========================================================
+全唐诗 联级统计报告
+========================================================
+输入文件           : input/tang_poems_cleaned.txt
+诗歌总数           : 42,452 首
+总句数（。！？切分）: 220,662 句（五言诗一句=一联10字）
+  其中 10字句(五言联): 142,835 句 (64.7%)
+  其中 14字句(七言联): 67,239 句 (30.5%)
+  其中 其他长度句  : 10,588 句 (4.8%)
+总单元数(相邻两句合并): 112,294 个   ← 论文需要的"总联数"
+  双句单元         : 108,368 个
+  单句单元         : 3,926 个
+平均每首单元数     : 2.65 个/首
+平均每单元字数     : 22.10 字/个
+单元内总字符数     : 2,482,076 字
+
+【论文可用表述】
+Each poem was segmented into 220,662 sentence-units delimited by
+terminal punctuation; every two adjacent sentence-units were grouped into
+one statistical window, yielding 112,294 windows in total (typically
+20 characters for pentasyllabic and 28 for heptasyllabic verse). BPE merging
+and co-occurrence counting were confined within each window.
