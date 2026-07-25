@@ -1,0 +1,37 @@
+表8统计检验报告（时序分析）
+================================================================
+
+【输入数据】
+  初唐 (Early Tang): n=2307, mean=1.7699, std=1.9400
+  盛唐 (High Tang): n=5112, mean=0.8092, std=1.4853
+  中唐 (Mid Tang): n=14167, mean=0.5806, std=1.6999
+  晚唐 (Late Tang): n=15316, mean=0.5286, std=1.6903
+
+【1. ANOVA】
+  F(3, 36898) = 388.86
+  p < 0.001
+  η² = 0.0306 (small)
+
+【2. 线性趋势】
+  L = -3.9525
+  t(36898) = -30.32
+  p < 0.001
+
+【3. Tukey HSD】
+  Early Tang vs High Tang: diff=+0.9607, q=32.17, p < 0.001
+  Early Tang vs Mid Tang: diff=+1.1893, q=44.48, p < 0.001
+  Early Tang vs Late Tang: diff=+1.2413, q=46.68, p < 0.001
+  High Tang vs Mid Tang: diff=+0.2286, q=11.77, p < 0.001
+  High Tang vs Late Tang: diff=+0.2806, q=14.59, p < 0.001
+  Mid Tang vs Late Tang: diff=+0.0520, q=3.75, p = 0.040
+
+【4. Welch + Holm】
+  Early Tang vs Late Tang: diff=+1.2413, t=29.11, p_holm < 0.001
+  Early Tang vs Mid Tang: diff=+1.1893, t=27.76, p_holm < 0.001
+  Early Tang vs High Tang: diff=+0.9607, t=21.15, p_holm < 0.001
+  High Tang vs Late Tang: diff=+0.2806, t=11.29, p_holm < 0.001
+  High Tang vs Mid Tang: diff=+0.2286, t=9.07, p_holm < 0.001
+  Mid Tang vs Late Tang: diff=+0.0520, t=2.63, p_holm = 0.009
+
+【论文句子】
+One-way ANOVA confirmed significant differences across the four periods (F(3, 36,898) = 388.86, p < 0.001, η² = 0.0306), and a linear contrast confirmed a significant monotonic decline in emotional valence from the Early to the Late Tang (t = -30.32, p < 0.001); all pairwise differences were significant (Tukey HSD, p < 0.05).
